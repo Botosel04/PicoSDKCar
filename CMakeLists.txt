@@ -8,6 +8,8 @@ pico_sdk_init()
 
 include_directories(include)
 
+set(PICO_DEOPTIMIZED_DEBUG 1)
+
 add_executable(
     main
     src/main.c

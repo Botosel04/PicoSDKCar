@@ -1,14 +1,7 @@
 # Downlaod
 
 ```bash
-git clone --recursive https://code.fbi.h-da.de/eingebettete-systeme/raspberry-pi-pico/ws2024.git
-```
-
-oder
-
-```bash
-# git clone https://code.fbi.h-da.de/eingebettete-systeme/raspberry-pi-pico/ws2024.git
-git submodule update --init --recursive
+git clone https://code.fbi.h-da.de/eingebettete-systeme/raspberry-pi-pico/ws2024.git
 ```
 
 Wenn ihr eures eigenes git Benutzten wollt müsst ihr den `.git` Ordner löschen.
