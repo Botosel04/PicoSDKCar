@@ -10,7 +10,7 @@
                 "id": "debug"
             },
             "type": "shell",
-            "command": "openocd -f interface/cmsis-dap.cfg -f target/rp2040.cfg -c 'adapter speed 5000' -c 'cmsis_dap_vid_pid 0x2e8a 0x000c' -c 'gdb_port 3333' -c 'tcl_port 6666' -c 'telnet_port 4444'",
+            "command": "openocd -f interface/cmsis-dap.cfg -f target/rp2040.cfg -c 'adapter speed 5000' -c 'cmsis-dap vid_pid 0x2e8a 0x000c' -c 'gdb_port 3333' -c 'tcl_port 6666' -c 'telnet_port 4444'",
             "problemMatcher": [],
             "runOptions": {
                 "runOn": "folderOpen"
