@@ -1,7 +1,7 @@
 # Downlaod
 
 ```bash
-git clone https://code.fbi.h-da.de/eingebettete-systeme/raspberry-pi-pico/ws2024.git
+git clone https://code.fbi.h-da.de/eingebettete-systeme/raspberry-pi-pico/ss2025.git
 ```
 
 Wenn ihr eures eigenes git Benutzten wollt müsst ihr den `.git` Ordner löschen.
